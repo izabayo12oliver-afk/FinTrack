@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sign Up - FinTrack</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="signup.js" defer></script>
+</head>
+
+<body>
+
+    <section class="auth-row page">
+
+        <form id="registerForm">
+
+            <div class="auth-card">
+
+                <div class="brand center">
+                    <span class="brand-mark">✦</span>
+                    FinTrack
+                </div>
+
+                <h2>Create Your Account</h2>
+
+                <p class="muted">
+                    Join thousands of users managing their finances better
+                </p>
+
+
+                <!-- Full Name -->
+
+                <input
+                    type="text"
+                    id="fullName"
+                    name="full_name"
+                    placeholder="Full Name"
+                    autocomplete="name"
+                >
+
+                <div id="fullNameError" class="error"></div>
+
+
+                <!-- Email -->
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Email Address"
+                    autocomplete="email"
+                >
+
+                <div id="emailError" class="error"></div>
+
+
+                <!-- Phone -->
+
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="Phone Number"
+                    autocomplete="tel"
+                >
+
+                <div id="phoneError" class="error"></div>
+
+
+                <!-- Password -->
+
+                <div class="password-field">
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Password"
+                        autocomplete="new-password"
+                    >
+                    <button type="button" class="password-toggle" id="togglePassword" aria-label="Show password">Show</button>
+                </div>
+
+                <div id="passwordError" class="error"></div>
+
+
+                <!-- Confirm Password -->
+
+                <div class="password-field">
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        name="confirm_password"
+                        placeholder="Confirm Password"
+                        autocomplete="new-password"
+                    >
+                    <button type="button" class="password-toggle" id="toggleConfirmPassword" aria-label="Show password">Show</button>
+                </div>
+
+                <div id="confirmPasswordError" class="error"></div>
+
+
+                <!-- Terms -->
+
+                <label class="check">
+
+                    <input
+                        type="checkbox"
+                        id="terms"
+                        name="terms"
+                    >
+
+                    <span>I agree to the Terms &amp; Conditions</span>
+
+                </label>
+
+                <div id="termsError" class="error"></div>
+
+
+                <!-- Submit -->
+
+                <button
+                    type="submit"
+                    class="btn btn-green wide"
+                >
+                    Create Account
+                </button>
+
+
+                <!-- Message -->
+
+                <p class="auth-foot" id="registerMessage">
+                    Already have an account?
+                    <a href="login.html">Login</a>
+                </p>
+
+            </div>
+
+        </form>
+
+    </section>
+
+</body>
+
+</html>
